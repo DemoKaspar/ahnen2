@@ -59,7 +59,7 @@ function App() {
     },
   ]);
 
-  const [selectedPerson, setSelectedPerson] = useState<Person | null>(null);
+  // const [selectedPerson, setSelectedPerson] = useState<Person | null>(null);
   const [editingPerson, setEditingPerson] = useState<Person | null>(null);
   const [editingEvent, setEditingEvent] = useState<HistoricalEvent | null>(null);
   const [backgroundImage, setBackgroundImage] = useState<string | undefined>(undefined);
@@ -208,20 +208,20 @@ function App() {
     setIsDragging(false);
   };
 
-  const getGenerationLabel = (gen: number): string => {
-    switch (gen) {
-      case 0:
-        return 'Root Person';
-      case 1:
-        return 'Parents';
-      case 2:
-        return 'Grandparents';
-      case 3:
-        return 'Great-Grandparents';
-      default:
-        return `Generation ${gen}`;
-    }
-  };
+  // const getGenerationLabel = (gen: number): string => {
+  //   switch (gen) {
+  //     case 0:
+  //       return 'Root Person';
+  //     case 1:
+  //       return 'Parents';
+  //     case 2:
+  //       return 'Grandparents';
+  //     case 3:
+  //       return 'Great-Grandparents';
+  //     default:
+  //       return `Generation ${gen}`;
+  //   }
+  // };
 
   return (
     <div className="flex h-screen w-screen overflow-hidden">

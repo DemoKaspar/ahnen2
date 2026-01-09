@@ -1,4 +1,4 @@
-import React, { forwardRef } from 'react';
+import { forwardRef } from 'react';
 import { describeArc, getSegmentGeometry } from '../utils/geometry';
 import { FamilyData, HistoricalEvent } from '../types/family';
 
@@ -82,7 +82,7 @@ const AncestryCanvas = forwardRef<SVGSVGElement, AncestryCanvasProps>(({
         })}
         
         {/* Create circular clipPaths for historical events */}
-        {historicalEvents.slice(0, 8).map((event, index) => (
+        {historicalEvents.slice(0, 8).map((_event, index) => (
           <clipPath key={`event-clip-${index}`} id={`event-clip-${index}`}>
             <circle cx="0" cy="0" r="15" />
           </clipPath>

@@ -110,7 +110,7 @@ export function getSegmentGeometry(
 ): SegmentGeometry {
   const innerRadius = generation * ringWidth;
   const outerRadius = (generation + 1) * ringWidth;
-  const textRadius = (innerRadius + outerRadius) / 2;
+  // const textRadius = (innerRadius + outerRadius) / 2;
 
   let startAngle: number;
   let endAngle: number;
